@@ -21,6 +21,7 @@
 /build
 
 # misc
+.fetch-client
 .DS_Store
 *.pem
 
