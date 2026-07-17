@@ -1,4 +1,4 @@
-const noop = () => undefined;
+const noop = (..._args: unknown[]) => undefined;
 
 type Tween = {
   kill: () => void;
