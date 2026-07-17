@@ -21,6 +21,7 @@
 /build
 
 # misc
+.fetch-client
 .DS_Store
 *.pem
 
@@ -44,3 +45,8 @@ next-env.d.ts
 DEX_SETUP_GUIDE.txt
 tester-codes
 package-lock.json
+
+# local Docker development environment
+Dockerfile
+.dockerignore
+docker-compose.yml
